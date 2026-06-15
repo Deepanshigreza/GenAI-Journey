@@ -1,0 +1,23 @@
+chunks = {
+    "admission": "Admission fee is ₹20,000",
+    "hostel": "Hostel fee is ₹50,000",
+    "exam": "Exam fee is ₹2,000",
+    "library":"Library fee is ₹500."
+}
+
+Question embeddings
+
+question = "What is the hostel fee?"
+
+Retriever:
+if "hostel" in question.lower():
+    print(chunks["hostel"])
+
+Process:
+Question
+↓
+Find matching chunk
+↓
+Answer
+
+This is baby RAG

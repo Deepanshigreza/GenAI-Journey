@@ -1,0 +1,12 @@
+
+Admission fee: ₹20,000
+
+Hostel fee: ₹50,000
+
+Exam fee: ₹2,000
+
+What is hostel fee
+
+You manually answer 50,000
+
+That is Retrieval

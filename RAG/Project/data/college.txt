@@ -1,0 +1,14 @@
+Admission Fee:
+The admission fee is ₹20,000.
+
+Hostel Fee:
+The hostel fee is ₹50,000.
+
+Exam Fee:
+The exam fee is ₹2,000.
+
+Library Fee:
+The library fee is ₹500.
+
+Attendance Requirement:
+Students need 75% attendance.

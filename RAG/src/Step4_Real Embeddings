@@ -1,0 +1,30 @@
+Instead of:
+if "hostel" in question
+
+AI converts:
+
+Question
+
+and
+
+Chunks
+into numbers.
+
+[120242, 12711, 382, 73406, 455, 11, 1302]
+[11476, 296, 12711, 382, 73406, 1434, 11, 1302]
+[54079, 12711, 382, 73406, 17, 11, 1302]
+
+[4827, 382, 290, 81798, 12711]
+Hostel Fee
+=
+[0.91, 0.22, 0.45]
+
+Question
+=
+[0.90, 0.25, 0.44]
+
+Because vectors are similar:
+
+Match found
+
+This is embedding search.
