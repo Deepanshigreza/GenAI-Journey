@@ -12,6 +12,7 @@ uploads/
 # ChromaDB vector store
 pdf_chroma/
 chroma/
+college_db/
 
 # Python cache
 __pycache__/
