@@ -7,8 +7,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-00d4aa?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.49-8b5cf6?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![ChromaDB](https://img.shields.io/badge/ChromaDB-1.5.9-3b82f6?style=flat-square&logo=chromadb&logoColor=white)](https://www.trychroma.com/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-emerald?style=flat-square)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)]()
+
 
 **Upload a PDF. Get an instant AI summary, document type classification, and natural-language Q&A — powered by vector search and a cloud LLM, with zero training data required.**
 
