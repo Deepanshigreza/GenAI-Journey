@@ -299,9 +299,6 @@ Contributions are welcome! The codebase is intentionally small (~250 lines Pytho
 - Add a dark/light theme toggle
 - Write unit tests for the RAG pipeline
 
-## License
-
-[MIT](LICENSE) — free for personal, educational, and commercial use.
 
 ---
 
